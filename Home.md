@@ -18,6 +18,22 @@ bench --site {sitename} install-app frappe-appointment
     - The Google API credentials with Google Calendar Events CRUD permission will be required to fetch the calendar data in the app.
     - Add the api key in Google Settings.
     - Settings: `Integrations > Google Settings`
+
+Minimum Google API scope required for the app to work
+
+ |  API  | Scope |
+ | ------------- | ------------- |
+ | Google Calendar API   | .../auth/calendar.calendarlist.readonly  |
+ | Google Calendar API  | .../auth/calendar.events.freebusy  |
+ | Google Calendar API  | .../auth/calendar.events.public.readonly  |
+ | Google Calendar API  | .../auth/calendar.calendarlist  |
+ | Google Calendar API  | .../auth/calendar.calendars  |
+ | Google Calendar API  | .../auth/calendar.calendars.readonly  |
+ | Google Calendar API  | .../auth/calendar.events  |
+ | Google Calendar API  | .../auth/calendar.events.owned  |
+ | Google Calendar API  | .../auth/calendar.events.owned.readonly  |
+ | Google Calendar API  | .../auth/calendar.events.readonly  |
+
     
 3. Add the user's Google Calendar
 
