@@ -23,7 +23,7 @@ The give doc will cover how you can create the `Google Calendar` entry and autho
 
 ***
 
-**3. `Authorize Google Calendar Access` given google calendar.**
+**3. `Authorize Google Calendar Access` for given google calendar.**
 
 <img width="824" alt="image" src="https://github.com/rtCamp/frappe-appointments/assets/69882648/c544976a-3b1a-4d5d-81dc-e6b09a7ff5c6">
 
