@@ -69,12 +69,12 @@ Replace `<BASE_URL>` with your Frappe installation URL, e.g., `https://erp-dev.r
 
 ---
 
-## 2. Frappe Appointments Setup
+## 2. Frappe Scheduler Setup
 
 ### Install the App (using bench)
 ```sh
-bench get-app git@github.com:rtCamp/frappe-appointment.git
-bench --site {sitename} install-app frappe-appointment
+bench get-app git@github.com:rtCamp/frappe-scheduler.git
+bench --site {sitename} install-app frappe-scheduler
 ```
 
 ### Configure Google Settings
