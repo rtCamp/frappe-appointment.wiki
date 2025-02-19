@@ -1,57 +1,29 @@
-## Frappe Appointments
+<div align="center">
+<img src="https://github.com/user-attachments/assets/a34e9ad0-0cba-44d4-a6e5-11b331554294" height="128" alt="Frappe Scheduler">
+<h2>Frappe Scheduler</h2>
+   Frappe app designed to streamline meeting scheduling with smart integrations.
+</div>
+<br>
+<br>
+<div align="center">
+<img src="https://github.com/user-attachments/assets/a5711327-477a-45aa-a9d8-acef1ab00848" width="1050" alt="Frappe Scheduler">
+</div>
+<br>
 
-The appointment scheduling app supports team functionality, allowing users to create groups with a shared calendar feature. This feature enables selecting time slots to generate meetings.
+# Frappe Scheduler  
 
-## Setup app on Frappe site
+**Frappe Scheduler** simplifies meeting coordination by letting others book time with you effortlessly—no more email back-and-forth. Stay in control of your availability with flexible scheduling options, whether you're an individual consultant or part of a team. 
 
-The given Docs will cover how as end-user we can use `Frappe Appointments`
+## Meeting Types  
 
-1. Install the app
+- **[Personal Meetings](https://github.com/rtCamp/frappe-scheduler/wiki/Personal-Meetings)**: Share a personal scheduling link for one-on-one meetings.  
+- **[Group Meetings](https://github.com/rtCamp/frappe-scheduler/wiki/Group-Meetings)**: Share a group scheduling link to coordinate meetings with multiple participants.  
 
-```
-bench get-app git@github.com:rtCamp/frappe-appointment.git
-bench --site {sitename} install-app frappe-appointment
-```
+## Key Features  
 
-2. Integrate Google Calendar into the frappe site
+- **Google Calendar Integration** – Prevents conflicts by syncing with Google Calendar.  
+- **ERPNext Leave Integration** – Automatically blocks unavailable time slots based on ERPNext leave records.  
+- **Zoom & Google Meet Integration** – Auto-generates meeting links for seamless virtual meetings.  
+- **Rescheduling Support** – Allows participants to easily modify meeting times if needed.  
 
-    - The Google API credentials with Google Calendar Events CRUD permission will be required to fetch the calendar data in the app.
-    - Add the api key in Google Settings.
-    - Settings: `Integrations > Google Settings`
-
-    Minimum Google API scope required for the app to work
-
-    |  API  | Scope |
-    | ------------- | ------------- |
-    | Google Calendar API   | .../auth/calendar.calendarlist.readonly  |
-    | Google Calendar API  | .../auth/calendar.events.freebusy  |
-    | Google Calendar API  | .../auth/calendar.events.public.readonly  |
-    | Google Calendar API  | .../auth/calendar.calendarlist  |
-    | Google Calendar API  | .../auth/calendar.calendars  |
-    | Google Calendar API  | .../auth/calendar.calendars.readonly  |
-    | Google Calendar API  | .../auth/calendar.events  |
-    | Google Calendar API  | .../auth/calendar.events.owned  |
-    | Google Calendar API  | .../auth/calendar.events.owned.readonly  |
-    | Google Calendar API  | .../auth/calendar.events.readonly  |
-
-    
-3. Add the user's Google Calendar
-
-    - After adding the API credentials, add the user's Google Calendar and authorize the app. 
-    - This will require making the events, fetching the event information, etc.
-    - DocType: `Google Calendar`
-
-
-4. Add the User Appointment Availability
-
-    - Add the user's availability for the week. This will be used while fetching the free slots for the user.
-    - DocType: `User Appointment Availability`
-
-5. Add Appointment Group
-
-    - Select the members and create a group to set up the page for scheduling the meeting.
-    - Mark `Publish On Website` as true to make the page public.
-    - You can define the `webhook` endpoint that the app will call when an event is created. Additionally, you can also pass the data in query parameters.
-    - DocType: `Appointment Group`
-
-
+For detailed setup and usage instructions, visit the [Frappe Scheduler Setup Guide](https://github.com/rtCamp/frappe-scheduler/wiki/System-Setup).  
