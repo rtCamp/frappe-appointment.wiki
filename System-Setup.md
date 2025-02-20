@@ -119,7 +119,7 @@ If a calendar is already linked, ensure that:
 - It is **Enabled**.
 - It is **Authorized**.
 - Zoom User Email
-  - Ensure that the **Zoom User Email** matches your **rtCamp email**.  
+  - Ensure that the **Zoom User Email** matches the email address you want to use with Zoom.  
 If incorrect, update and save the changes.
 
 
