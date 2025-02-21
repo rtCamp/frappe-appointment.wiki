@@ -3,7 +3,9 @@
 > **Note:** These steps must be performed by each user with their own account (not the administrator account).
 
 ### Steps:
-1. Navigate to **Google Calendar List** from the **Awesomebar**.
+1. Navigate to **Google Calendar List** from the **AwesomeBar / SearchBar**.
+
+![image](https://github.com/user-attachments/assets/02a5681c-a0c6-4ef2-b55d-746175ecd715)
 
 ![image](https://github.com/user-attachments/assets/c853a92d-bb25-4c26-ac4b-16dc87365e03)
 
