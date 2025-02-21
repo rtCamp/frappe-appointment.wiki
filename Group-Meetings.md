@@ -1,4 +1,6 @@
-# Group Scheduling
+Group meetings help coordinate discussions involving multiple participants. Follow the steps below to create and share a group scheduling link.
+
+## Steps to Set Up a Group Meeting
 
 ## 1. Setup Appointment Group
 
