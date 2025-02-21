@@ -1,7 +1,7 @@
 # Google Calendar Setup
 
 > [!NOTE]
-> **Note:** These steps must be performed by each user with their own account (not the administrator account).
+> These steps must be performed by each User with their own account (not the administrator account).
 
 ### Steps:
 1. Navigate to **Google Calendar List** from the **AwesomeBar / SearchBar**.
