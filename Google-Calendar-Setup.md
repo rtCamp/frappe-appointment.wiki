@@ -1,32 +1,34 @@
-The give doc will cover how you can create the `Google Calendar` entry and authorize the app to create the google event with given google calendar.
+## Google Calendar Setup
 
-## Create new `Google Calendar`
+> **Note:** These steps must be performed by each user with their own account (not the administrator account).
+
+### Steps:
+1. Navigate to **Google Calendar List** from the **Awesomebar**.
+
+![image](https://github.com/user-attachments/assets/c853a92d-bb25-4c26-ac4b-16dc87365e03)
+
+2. Click on **Add Google Calendar** button.
+3. Fill in the required details:
+   - **Calendar Name**  
+   - **User**
+4. Click **Save**.
+5. Once the document is saved, authorize your calendar by clicking **Authorize Google Calendar Access**.
+6. Verify that **Is Google Calendar Authorized** is checked.
+7. Check **Ignore All Day Events** if you want to allow scheduling during event days.
+
+![image](https://github.com/user-attachments/assets/4ea72f02-9038-4ac4-a8a9-53eb85af862b)
+
+![image](https://github.com/user-attachments/assets/572ad404-c9ec-4554-aeaa-e97e0da88644)
+
+---
+
+## Existing Calendar
+
+If a calendar is already linked, ensure that:
+- It is **Enabled**.
+- It is **Authorized**.
+- Zoom User Email
+  - Ensure that the **Zoom User Email** matches the email address you want to use with Zoom.  
+If incorrect, update and save the changes.
 
 
-<img width="1459" alt="image" src="https://github.com/rtCamp/frappe-appointments/assets/69882648/0d44d774-dc77-484f-a0e7-2b0aa381e950">
-
-
-1. Enter the `google calendar` name and select the user for a given calendar.
-
-***
-
-2. Enter the `google calendar ID`.
-
-<img width="1470" alt="image" src="https://github.com/rtCamp/frappe-appointments/assets/69882648/bd57872a-3cfa-45e0-998a-7aa4446832f7">
-
-**To get google calendar ID for given calendar, follow below steps**
-
-* Go to `Settings and sharing` section for given calendar.
-* Copy the `Calendar ID` given under `Integrate calendar` section.
-
-<img width="1147" alt="image" src="https://github.com/rtCamp/frappe-appointments/assets/69882648/3fab2d94-dc30-43bf-844d-850ba76688c2">
-
-***
-
-**3. `Authorize Google Calendar Access` for given google calendar.**
-
-<img width="824" alt="image" src="https://github.com/rtCamp/frappe-appointments/assets/69882648/c544976a-3b1a-4d5d-81dc-e6b09a7ff5c6">
-
-***
-
-**4. Now, you can use given `Google Calendar` in `Appointment Group` and `User Appointment Availability`**
