@@ -1,6 +1,6 @@
 # System Setup
 
-## 1. Google Calendar Setup
+## 1. Google Cloud Setup
 
 ### Create a Google Project (If Not Already Created)
 1. Visit [Google Cloud Project Creation](https://console.cloud.google.com/).
