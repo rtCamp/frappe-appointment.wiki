@@ -3,8 +3,14 @@
 ## 1. User Appointment Availability
 
 ### Steps:
-1. Navigate to **User Appointment Availability** Doctype.
+1. Navigate to **User Appointment Availability** Doctype (Search User Appointment Availability in AwesomeBar / Search Bar).
+
+![image](https://github.com/user-attachments/assets/edc919ef-a580-4f2d-85a5-165404eda2cb)
+
+
 2. Click on **Add User Appointment Availability** if not already created.
+
+![image](https://github.com/user-attachments/assets/63311296-eb29-49fd-8b2b-940db2c41bcb)
 
 ![image](https://github.com/user-attachments/assets/5f059243-02cd-417c-9a81-61e25e75578a)
 
