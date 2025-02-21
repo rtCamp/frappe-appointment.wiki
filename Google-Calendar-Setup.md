@@ -1,4 +1,4 @@
-## Google Calendar Setup
+# Google Calendar Setup
 
 > **Note:** These steps must be performed by each user with their own account (not the administrator account).
 
