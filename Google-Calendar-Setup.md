@@ -1,5 +1,6 @@
 # Google Calendar Setup
 
+> [!NOTE]
 > **Note:** These steps must be performed by each user with their own account (not the administrator account).
 
 ### Steps:
