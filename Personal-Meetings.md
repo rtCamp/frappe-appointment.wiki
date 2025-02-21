@@ -2,6 +2,9 @@
 
 ## 1. User Appointment Availability
 
+> [!IMPORTANT]
+> Before proceeding with these steps, ensure your [Google Calendar](https://github.com/rtCamp/frappe-scheduler/wiki/Google-Calendar-Setup) is configured.
+
 ### Steps:
 1. Navigate to **User Appointment Availability** Doctype (Search User Appointment Availability in AwesomeBar / Search Bar).
 
