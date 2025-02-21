@@ -1,4 +1,6 @@
-# Personal Scheduling
+Personal meetings allow you to schedule one-on-one sessions efficiently. Use the steps below to set up and share your personal scheduling link.
+
+## Steps to Set Up a Personal Meeting
 
 ## 1. User Appointment Availability
 
