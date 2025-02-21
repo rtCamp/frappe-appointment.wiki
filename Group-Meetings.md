@@ -2,6 +2,10 @@
 
 ## 1. Setup Appointment Group
 
+> [!IMPORTANT]
+> Before proceeding with these steps, ensure your [Google Calendar](https://github.com/rtCamp/frappe-scheduler/wiki/Google-Calendar-Setup) is configured.
+
+### Steps:
 1. Navigate to **Appointment Group** Doctype.
 
 ![image](https://github.com/user-attachments/assets/98843096-baa6-4cf6-88eb-e1652d86c649)
