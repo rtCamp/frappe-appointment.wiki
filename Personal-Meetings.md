@@ -56,9 +56,9 @@ For each appointment type, add:
 
 
 ### View Personal Scheduling Page:
-- Click **Personal Meeting** button to access the **Personal Scheduling Page** and view all past scheduled meetings (If the button is not visible, reload the page).
+- Click **Copy Scheduler Link** button to copy the **Personal Scheduling** link (If the button is not visible, reload the page).
 
-![image](https://github.com/user-attachments/assets/ed51c163-3476-4656-a4ca-aabfe9ff2e8a)
+![image](https://github.com/user-attachments/assets/2ea1ce43-08f6-4130-b8b6-ab1d5baef63e)
 
 
 Once copied, paste the link into your browser. A page will open where others can schedule meetings with you.  
@@ -103,9 +103,9 @@ Upon scheduling:
 ### Steps:
 1. Navigate to **User Appointment Availability** Doctype.
 
-![image](https://github.com/user-attachments/assets/05e0ed83-7633-474d-9a0e-409aaed4c3cd)
+![image](https://github.com/user-attachments/assets/23c33acd-4843-47f7-ac2f-e67b85b24bd3)
 
-2. Click on **Personal Meeting** and select **View Meetings**.
+2. Click on **Personal Meeting** and select **View Past Meetings**.
 3. Click **Copy Reschedule Link** for the desired meeting.
 
 ![image](https://github.com/user-attachments/assets/82b24ed7-3331-4dac-851a-77395724c4f2)
