@@ -120,7 +120,6 @@ Upon scheduling:
 
 ![image](https://github.com/user-attachments/assets/e345dc8e-033c-45c7-8b43-508a00a3c068)
 
-
 ---
 
 ## Key Points To Remember:
@@ -133,5 +132,38 @@ Upon scheduling:
 
 ### Personal Scheduling Link:
 - Use the generated link to share your availability.
+
+---
+
+## Miscellaneous
+
+## Add 🌄 Banner to your **Personal Meetings**
+
+Give your personal meetings a distinctive and professional touch by adding a custom banner.
+
+### Steps to Add a Banner:
+
+1. Click on the **Awesome Bar / Search Bar**
+2. Search for **"User List"** and click on it.
+
+![image](https://github.com/user-attachments/assets/a3259a67-e85b-4296-baa7-51a0fa132829)
+
+3. Find your **User** from the list view and open it.
+
+![image](https://github.com/user-attachments/assets/a490bc84-4264-4d18-9272-a9b2efd9e586)
+
+
+4. Navigate to the **Settings Tab** and open **Desk Settings**.
+
+![image](https://github.com/user-attachments/assets/a517c5b0-2238-4e1b-8c30-77aa7a916296)
+
+5. **Attach Your Preferred Banner Image** in the Upload dialog box.
+   - Ensure the image is not set to **private**; otherwise, it won’t be displayed to external users.
+
+![image](https://github.com/user-attachments/assets/7d623d6f-1783-4182-b562-46618097f5c1)
+
+6. **Enjoy Your Personalized Meeting Experience!** 🎉
+
+![image](https://github.com/user-attachments/assets/1cee8497-c6d5-4ec4-b82a-0b55bd68f271)
 
 
