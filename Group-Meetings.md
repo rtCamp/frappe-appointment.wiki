@@ -5,7 +5,7 @@ Group meetings help coordinate discussions involving multiple participants. Foll
 ## 1. Setup Appointment Group
 
 > [!IMPORTANT]
-> Before proceeding with these steps, ensure your [Google Calendar](https://github.com/rtCamp/frappe-scheduler/wiki/Google-Calendar-Setup) is configured.
+> Before proceeding with these steps, ensure your [Google Calendar](https://github.com/rtCamp/frappe-appointment/wiki/Google-Calendar-Setup) is configured.
 
 ### Steps:
 1. Navigate to **Appointment Group** Doctype.
