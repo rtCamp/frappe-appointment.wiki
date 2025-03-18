@@ -16,8 +16,8 @@
 
 ## Meeting Types  
 
-- **[Personal Meetings](https://github.com/rtCamp/frappe-scheduler/wiki/Personal-Meetings)**: Share a personal scheduling link for one-on-one meetings.  
-- **[Group Meetings](https://github.com/rtCamp/frappe-scheduler/wiki/Group-Meetings)**: Share a group scheduling link to coordinate meetings with multiple participants.  
+- **[Personal Meetings](https://github.com/rtCamp/frappe-appointment/wiki/Personal-Meetings)**: Share a personal scheduling link for one-on-one meetings.  
+- **[Group Meetings](https://github.com/rtCamp/frappe-appointment/wiki/Group-Meetings)**: Share a group scheduling link to coordinate meetings with multiple participants.  
 
 ## Key Features  
 
@@ -26,4 +26,4 @@
 - **Zoom & Google Meet Integration** – Auto-generates meeting links for seamless virtual meetings.  
 - **Rescheduling Support** – Allows participants to easily modify meeting times if needed.  
 
-For detailed setup and usage instructions, visit the [Frappe Appointment Setup Guide](https://github.com/rtCamp/frappe-scheduler/wiki/System-Setup).  
+For detailed setup and usage instructions, visit the [Frappe Appointment Setup Guide](https://github.com/rtCamp/frappe-appointment/wiki/System-Setup).  
