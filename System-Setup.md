@@ -69,7 +69,7 @@ Replace `<BASE_URL>` with your Frappe installation URL, e.g., `https://erp-dev.r
 
 ---
 
-## 2. Frappe Scheduler Setup
+## 2. Frappe Appointment Setup
 
 ### Install the App (using bench)
 ```sh
